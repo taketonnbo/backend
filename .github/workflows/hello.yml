@@ -1,0 +1,11 @@
+# ワークフロー名称
+name: Hello
+# イベント ワークフロー起点
+on: push
+# ジョブ ワークフローの実行単位
+jobs:
+    hello: # ジョブ名
+        runs-on: ubuntu-latest # ランナー ジョブの実行環境（実行環境をプロビジョニングする）
+        steps: # ステップ 処理の実行単位
+            - run: echo "Hello World" # runキーでシェルコマンドを実行
+            - uses: actions/checkout@v4 # usesキーでアクションを実行（withキーでアクションのパラメータを指定）
