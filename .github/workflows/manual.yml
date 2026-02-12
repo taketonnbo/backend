@@ -1,0 +1,14 @@
+name: manual
+on: 
+    workflow_dispatch: # 実行手動
+        inputs: # 入力パラメータ
+            greeting: # 入力パラメータ名
+                type: string # データ型
+                default: Hello # デフォルト値
+                required: true # 入力パラメータ必須
+                description: A cheerful word # 入力パラメータ説明
+jobs:
+    run:
+        runs-on: ubuntu-latest
+        steps:
+            - run: echo "${{ inputs.greeting }} World" # 入力パラメータを参照

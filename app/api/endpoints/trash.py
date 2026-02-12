@@ -46,9 +46,9 @@ async def upload_calendar(
         logger = logging.getLogger(__name__)
         logger.info(f"API Key configured: {api_key[:10]}...")
         genai.configure(api_key=api_key)
-        # Use gemini-1.5-pro which has better availability
-        model = genai.GenerativeModel("gemini-1.5-pro")
-        logger.info("Gemini model initialized successfully")
+        # Use gemini-3-flash - fast, cost-effective, and available in 2026
+        model = genai.GenerativeModel("gemini-3-flash")
+        logger.info("Gemini model (gemini-3-flash) initialized successfully")
 
         # Save uploaded file temporarily to pass to the model if needed,
         # or pass bytes if supported. Gemini client handles bytes mostly via Part objects or specific methods.
