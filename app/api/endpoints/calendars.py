@@ -1,12 +1,12 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from typing import List
-from backend.app.core.database import SessionLocal
-from backend.app.models.calendar import Calendar
-from backend.app.models.user import User
-from backend.app.models.trash import TrashSchedule
-from backend.app.schemas import calendar as schemas
-from backend.app.schemas import trash as trash_schemas
+from app.core.database import SessionLocal
+from app.models.calendar import Calendar
+from app.models.user import User
+from app.models.trash import TrashSchedule
+from app.schemas import calendar as schemas
+from app.schemas import trash as trash_schemas
 
 router = APIRouter()
 
